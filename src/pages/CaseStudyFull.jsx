@@ -1667,7 +1667,7 @@ export default function CaseStudyFull() {
         <div className="footer-links">
           <a href="https://www.linkedin.com/in/kristin-garza" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="mailto:kmkerney221@gmail.com">Email</a>
-          <a href="/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <a href="/KristinGarzaResume.pdf" target="_blank" rel="noreferrer">Resume</a>
         </div>
       </footer>
 

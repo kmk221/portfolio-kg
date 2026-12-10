@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "resume": "node resume/generate-resume.mjs",
+    "build": "npm run resume && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

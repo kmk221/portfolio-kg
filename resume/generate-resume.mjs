@@ -30,8 +30,8 @@ const CONTACTS = [
 ]
 
 const ABOUT =
-  'Senior UX Designer with 10+ years of experience across enterprise financial services, product strategy, and leadership. ' +
-  'I specialize in bringing clarity to complex institutional workflows and making data-dense tools feel simple, thoughtful, and human. ' +
+  'Senior UX Designer with 10+ years of experience across financial services, product design and strategy, and leadership. ' +
+  'I specialize in bringing clarity to complex workflows making them feel simple, thoughtful, and human. ' +
   'My work is shaped by real needs and data but guided by instinct, bold choices, and design that challenges what’s expected. ' +
   'My goal is to lower barriers, create momentum, and help people feel more capable, confident, and connected to what matters.'
 
